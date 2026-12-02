@@ -1,0 +1,16 @@
+plugins {
+    id 'java'
+}
+
+group = 'de.consolecrafter'
+version = '1.0.0'
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 17
+}
+
+jar {
+    manifest {
+        attributes 'Main-Class': 'de.consolecrafter.example.Main'
+    }
+}
